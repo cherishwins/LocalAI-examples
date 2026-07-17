@@ -1,5 +1,5 @@
-llama_index==0.11.20
-requests==2.32.3
+llama_index==0.13.0
+requests==2.33.0
 weaviate_client==4.9.0
 transformers
 torch
